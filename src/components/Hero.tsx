@@ -15,6 +15,7 @@ export const Hero = () => {
       <div className="absolute inset-0 z-0 flex items-center justify-center overflow-hidden pointer-events-none">
         <video
           src="/vid/video_2026-02-26_19-46-32.mp4"
+          poster="/img/frame-1 (1).png"
           autoPlay
           loop
           muted
